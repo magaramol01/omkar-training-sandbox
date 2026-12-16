@@ -9,6 +9,19 @@ A training repo for learning **Python, FastAPI, MongoDB, PostgreSQL and React**,
 3. Use one branch per task, named `week<N>/<short-task-name>` (e.g. `week2/vessels-crud`).
 4. Open a PR for each task, with a description, how to test it and screenshots.
 5. Stuck for more than 2 hours? Ask your mentor.
+6. Write the code yourself. See [Using AI Tools](#using-ai-tools) below.
+
+## Using AI Tools
+Try not to use AI for any coding task. Learn from AI, but don't let it do your job.
+
+| ✅ OK: learning with AI | ❌ Not OK: AI doing the work |
+|---|---|
+| Asking it to explain a concept, error message or piece of documentation | Asking it to write the code for a task |
+| Asking why your own code doesn't work, then fixing it yourself | Pasting its code into your branch |
+| Asking for practice questions or a quiz on a topic | Using AI autocomplete or agents (e.g. Copilot, Cursor) to write code in this repo |
+| Comparing approaches after you have written your own solution | Using AI to write PR descriptions, notes or the retrospective |
+
+At every review, expect to explain any line of your code. If you can't explain it, rewrite it until you can.
 
 ## Weekly Rhythm
 - **Daily:** 15-min check-in
