@@ -1,14 +1,13 @@
-# Day 2 – FastAPI
+# Week 2, Day 2 – FastAPI
 
-Branch: `week1/vessels-crud`
+Branch: `week2/vessels-crud`
 
 ## Tasks
-- [ ] Install FastAPI and Uvicorn, and add them to `requirements.txt`
 - [ ] Create a FastAPI app with `GET /health`
 - [ ] Define Pydantic `Vessel` models (create, update and response)
-- [ ] Implement in-memory CRUD for `/vessels` (list, get, create, update, delete)
+- [ ] Implement in-memory CRUD for `/vessels`
 - [ ] Return correct status codes: 201 on create, 404 when not found, 422 on validation errors
-- [ ] Explore the interactive docs at `/docs`
+- [ ] Explore the interactive docs at `/docs`; compare with how you built Express APIs
 
 ## Resources
 - Python tutorial: https://docs.python.org/3/tutorial/

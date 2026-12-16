@@ -3,15 +3,15 @@
 ## 1. Branch Naming
 One branch per task, named `week<N>/<short-task-name>`:
 
-- `week1/python-basics`
-- `week1/vessels-crud`
-- `week1/aggregations`
+- `week1/git-basics`
+- `week2/vessels-crud`
+- `week3/ci`
 
 Always branch from an up-to-date `main`:
 
 ```bash
 git checkout main && git pull
-git checkout -b week1/vessels-crud
+git checkout -b week2/vessels-crud
 ```
 
 ## 2. Commit Message Style
