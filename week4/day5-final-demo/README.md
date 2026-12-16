@@ -4,7 +4,7 @@ Branch: `week4/final-demo`
 
 ## Tasks
 - [ ] Fresh-clone test: follow your own README on a clean checkout
-- [ ] Final demo (30 min): walkthrough, code tour, one thing you would redo
+- [ ] Final demo at the Monday review (30 min): walkthrough, code tour, one thing you would redo
 - [ ] Write `week4/notes/retrospective.md`: what went well, what was hard, what to learn next
 - [ ] Self-review: pick your weakest PR and list what you would change
 

@@ -5,7 +5,7 @@ Branch: `week3/compare-demo`
 ## Tasks
 - [ ] Write `week3/notes/mongo-vs-postgres.md`: schema, queries, performance, when to use each
 - [ ] Update the README for both stores
-- [ ] Raise the PR and demo: same API, two databases, green CI
+- [ ] Raise the PR by end of Friday; demo at the Monday review: same API, two databases, green CI
 
 ## Resources
 - PostgreSQL tutorial: https://www.postgresql.org/docs/current/tutorial.html

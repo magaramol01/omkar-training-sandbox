@@ -8,7 +8,7 @@ Branch: `week1/compose`
 - [ ] Add health checks and `depends_on: condition: service_healthy`
 - [ ] Use `env_file` with a `.env` copied from `.env.example`
 - [ ] Practise `compose up -d`, `logs -f`, `exec`, `down` vs `down -v`
-- [ ] Raise the PR and demo: clone → `docker compose up` → working API in under 2 minutes
+- [ ] Raise the PR by end of Friday; demo at the Monday review: clone → `docker compose up` → working API in under 2 minutes
 
 ## Resources
 - Pro Git book: https://git-scm.com/book/en/v2

@@ -13,7 +13,7 @@ A training repo for learning **Python, FastAPI, MongoDB, PostgreSQL and React**,
 ## Weekly Rhythm
 - **Daily:** 15-min check-in
 - **Ongoing:** PR reviews
-- **Friday:** 45-min demo
+- **Monday:** 45-min weekly review and demo of the previous week's work
 - **Weekly:** 1:1 with your mentor
 
 ## Setup
@@ -33,11 +33,11 @@ docker compose up -d
 
 ## 4-Week Plan
 
-| Week | Focus | Outcome |
-|------|-------|---------|
-| [1](week1/README.md) | Git, Docker & the command line | Containerised Express API + Compose stack (API, MongoDB, PostgreSQL); clean PR workflow |
-| [2](week2/README.md) | Python, FastAPI & MongoDB | Tested Vessels + Voyages API on MongoDB with 5 aggregations, running in Docker |
-| [3](week3/README.md) | PostgreSQL, code quality & CI | Same API on PostgreSQL (SQLAlchemy + Alembic), SQL aggregations, GitHub Actions CI |
-| [4](week4/README.md) | React dashboard & capstone | React + TypeScript dashboard; full stack runs with one `docker compose up` |
+| Week | Dates | Review | Focus | Outcome |
+|------|-------|--------|-------|---------|
+| [1](week1/README.md) | Mon 21 – Fri 25 Dec 2026 | Mon 28 Dec | Git, Docker & the command line | Containerised Express API + Compose stack (API, MongoDB, PostgreSQL); clean PR workflow |
+| [2](week2/README.md) | Mon 28 Dec 2026 – Fri 1 Jan 2027 | Mon 4 Jan | Python, FastAPI & MongoDB | Tested Vessels + Voyages API on MongoDB with 5 aggregations, running in Docker |
+| [3](week3/README.md) | Mon 4 – Fri 8 Jan 2027 | Mon 11 Jan | PostgreSQL, code quality & CI | Same API on PostgreSQL (SQLAlchemy + Alembic), SQL aggregations, GitHub Actions CI |
+| [4](week4/README.md) | Mon 11 – Fri 15 Jan 2027 | Mon 18 Jan (final review) | React dashboard & capstone | React + TypeScript dashboard; full stack runs with one `docker compose up` |
 
-Each week ends with a Friday demo. Each week's README lists daily tasks as checkboxes; each day folder has its own README.
+Each week's work is reviewed and demoed on the following Monday, before the next week starts. Raise the week's PR by end of Friday so it can be reviewed beforehand. Each week's README lists daily tasks as checkboxes; each day folder has its own README.

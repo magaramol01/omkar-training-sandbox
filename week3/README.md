@@ -1,5 +1,8 @@
 # Week 3 – PostgreSQL, Code Quality & CI
 
+**Dates:** Mon 4 – Fri 8 Jan 2027  
+**Review & demo:** Mon 11 Jan 2027
+
 ## Goal
 Store the same vessel and voyage data in PostgreSQL, compare it with MongoDB, and add automated checks so every PR is linted, tested and built.
 
@@ -32,7 +35,7 @@ Store the same vessel and voyage data in PostgreSQL, compare it with MongoDB, an
 ## Day 5 – Comparison & Demo ([details](day5-compare-demo/README.md))
 - [ ] Write `week3/notes/mongo-vs-postgres.md`: schema, queries, performance, when to use each
 - [ ] Update the README for both stores
-- [ ] Raise the PR and demo: same API, two databases, green CI
+- [ ] Raise the PR by end of Friday; demo at the Monday review: same API, two databases, green CI
 
 ## Deliverables
 - [ ] PostgreSQL schema with Alembic migrations and seed script

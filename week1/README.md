@@ -1,5 +1,8 @@
 # Week 1 – Git, Docker & the Command Line
 
+**Dates:** Mon 21 – Fri 25 Dec 2026  
+**Review & demo:** Mon 28 Dec 2026
+
 ## Goal
 Be comfortable with the daily engineering workflow: the shell, Git branching and pull requests, Docker images and containers, and Docker Compose. Every later week builds on this.
 
@@ -41,7 +44,7 @@ Be comfortable with the daily engineering workflow: the shell, Git branching and
 - [ ] Add health checks and `depends_on: condition: service_healthy`
 - [ ] Use `env_file` with a `.env` copied from `.env.example`
 - [ ] Practise `compose up -d`, `logs -f`, `exec`, `down` vs `down -v`
-- [ ] Raise the PR and demo: clone → `docker compose up` → working API in under 2 minutes
+- [ ] Raise the PR by end of Friday; demo at the Monday review: clone → `docker compose up` → working API in under 2 minutes
 
 ## Deliverables
 - [ ] Git cheat sheet in your own words (`week1/notes/git.md`)

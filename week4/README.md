@@ -1,5 +1,8 @@
 # Week 4 – React Dashboard & Capstone
 
+**Dates:** Mon 11 – Fri 15 Jan 2027  
+**Review & demo:** Mon 18 Jan 2027 (final review)
+
 ## Goal
 Build a React + TypeScript front end on top of the API and ship the whole stack with one `docker compose up`.
 
@@ -30,7 +33,7 @@ Build a React + TypeScript front end on top of the API and ship the whole stack 
 
 ## Day 5 – Final Demo & Retrospective ([details](day5-final-demo/README.md))
 - [ ] Fresh-clone test: follow your own README on a clean checkout
-- [ ] Final demo (30 min): walkthrough, code tour, one thing you would redo
+- [ ] Final demo at the Monday review (30 min): walkthrough, code tour, one thing you would redo
 - [ ] Write `week4/notes/retrospective.md`: what went well, what was hard, what to learn next
 - [ ] Self-review: pick your weakest PR and list what you would change
 
