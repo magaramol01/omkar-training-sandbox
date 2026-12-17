@@ -3,12 +3,12 @@
 Branch: `week1/git-collab`
 
 ## Tasks
-- [ ] Branches: create, switch, list, delete; naming `week<N>/<task>`
-- [ ] Merge vs rebase: try both on a throwaway branch and explain the difference in your notes
-- [ ] Create a merge conflict on purpose and resolve it
-- [ ] Interactive rebase to squash and reword commits before a PR
-- [ ] Open a PR using the template; respond to review comments with new commits
-- [ ] Complete levels 1–8 of *Learn Git Branching* (Main tab)
+- [+] Branches: create, switch, list, delete; naming `week<N>/<task>`
+- [+] Merge vs rebase: try both on a throwaway branch and explain the difference in your notes
+- [+] Create a merge conflict on purpose and resolve it
+- [+] Interactive rebase to squash and reword commits before a PR
+- [+] Open a PR using the template; respond to review comments with new commits
+- [+] Complete levels 1–8 of *Learn Git Branching* (Main tab)
 
 ## Resources
 - Pro Git book: https://git-scm.com/book/en/v2
