@@ -1,0 +1,63 @@
+services:
+  mongo:
+    image: mongo:7
+    container_name: mongocontainer
+    volumes:
+       - mongodata:/data/db
+    ports: 
+       - "27017:27017"
+    env_file:
+       - ./app/.env
+    networks:
+      - app_network
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.runCommand({ping: 1})"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+
+  api:
+    build:
+      context: ./app
+      dockerfile: dockerfile
+    ports: 
+       - "8080:3000"
+    volumes: 
+       - ../../week2/day1-python-basics/data/vessels.csv:/data/vessels.csv:ro
+    env_file:
+       - ./app/.env
+    networks:
+      - app_network
+    depends_on:
+      postgres:
+        condition: service_healthy
+      mongo:
+        condition: service_healthy
+
+  
+  
+  postgres:
+    image: postgres:16
+    container_name: postgrescontainer
+    volumes: 
+       - postgresdata:/var/lib/postgresql/data
+    env_file:
+       - ./app/.env
+    networks:
+      - app_network
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER:-postgres} -d $${POSTGRES_DB:-postgres}"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+
+
+volumes:
+  postgresdata: null
+  mongodata: null
+
+networks:
+  app_network:
+    driver: bridge
