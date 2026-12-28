@@ -12,7 +12,7 @@ class Vessel:
     flag : str
     gross_tonnage : int
 
-def parse_row(row : dict[str:str]) -> Vessel:
+def parse_row(row : dict[str,str]) -> Vessel:
     return Vessel(name=row["name"].strip(),imo=int(row["imo"].strip()),type=(row["type"].strip()),flag=(row["flag"].strip()),gross_tonnage=int(row["gross_tonnage"].strip()))
 
 
@@ -67,7 +67,7 @@ def print_count(counts :tuple[dict[str,int],dict[str,int],int,int] ) -> None:
 
 
 if __name__ == "__main__":
-    csv_path : Path = Path("./../data/vessels.csv") 
+    csv_path : Path = Path(__file__).resolve().parent.parent/"data"/"vessels.csv"
     vessel_list = csv_reader(csv_path)
     print_count(vessel_count(vessel_list))
 
